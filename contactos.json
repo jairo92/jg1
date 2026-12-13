@@ -1,0 +1,39 @@
+{
+  "grupos": [
+    {
+      "nombre": "Phantom Tunnel 1",
+      "url": "https://chat.whatsapp.com/FdINlpiNku91fw3pFgKfSA?s=cl&p=a&iam=2",
+      "activo": true
+    },
+    {
+      "nombre": "Phantom Tunnel 2",
+      "url": "https://chat.whatsapp.com/BmDjQRivay09uq4PAmXyWH?s=cl&p=a&iam=2",
+      "activo": true
+    },
+    {
+      "nombre": "Phantom Tunnel 3",
+      "url": "https://chat.whatsapp.com/CKW5821gSoT4Kp3tNFerNG?s=cl&p=a&iam=2",
+      "activo": true
+    }
+  ],
+  "vendedores": [
+    {
+      "nombre": "JG",
+      "pais": "México",
+      "url": "https://wa.me/523411232368",
+      "activo": true
+    },
+    {
+      "nombre": "Celeste",
+      "pais": "México",
+      "url": "https://wa.me/526679238173",
+      "activo": true
+    },
+    {
+      "nombre": "Vendedor 3",
+      "pais": "México",
+      "url": "",
+      "activo": false
+    }
+  ]
+}
